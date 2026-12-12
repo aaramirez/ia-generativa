@@ -1,0 +1,33 @@
+# IA generativa
+
+> Usar la IA generativa en el trabajo, sin tecnicismos: qué puede y qué no, cómo pedir bien, cómo verificar, qué hacer con texto, imágenes y datos, casos por área y cómo llevarla a tu equipo.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/ia-generativa/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/ia-generativa/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/ia-generativa/temario.md)
+
+## Parte 1 · Entender la herramienta
+
+- [01. Qué puede y qué no](https://aaramirez.github.io/ia-generativa/01-que-puede-y-que-no.md)
+- [02. Alucinaciones y verificar](https://aaramirez.github.io/ia-generativa/02-alucinaciones-y-verificar.md)
+
+## Parte 2 · Pedir bien
+
+- [03. Pedir bien](https://aaramirez.github.io/ia-generativa/03-pedir-bien.md)
+- [04. Trabajar con tus documentos](https://aaramirez.github.io/ia-generativa/04-trabajar-con-tus-documentos.md)
+
+## Parte 3 · Las tareas de todos los días
+
+- [05. Texto](https://aaramirez.github.io/ia-generativa/05-texto.md)
+- [06. Imagen, audio y video](https://aaramirez.github.io/ia-generativa/06-imagen-audio-y-video.md)
+- [07. Datos y hojas de cálculo](https://aaramirez.github.io/ia-generativa/07-datos-y-hojas-de-calculo.md)
+- [08. Código para no programadores](https://aaramirez.github.io/ia-generativa/08-codigo-para-no-programadores.md)
+
+## Parte 4 · La IA en tu área y tu equipo
+
+- [09. Casos por área](https://aaramirez.github.io/ia-generativa/09-casos-por-area.md)
+- [10. Adoptar en tu equipo](https://aaramirez.github.io/ia-generativa/10-adoptar-en-tu-equipo.md)
